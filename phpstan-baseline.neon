@@ -90,9 +90,3 @@ parameters:
 			count: 1
 			path: tests/App/AppKernel.php
 
-		-
-			message: '#^Method Nucleos\\LastFmBundle\\Tests\\EventDispatcher\\TestEventDispatcher\:\:dispatch\(\) has parameter \$eventName with no type specified\.$#'
-			identifier: missingType.parameter
-			count: 1
-			path: tests/EventDispatcher/TestEventDispatcher.php
-
